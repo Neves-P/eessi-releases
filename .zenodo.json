@@ -1,32 +1,37 @@
 {
   "title": "EESSI - European Environment for Scientific Software Installations",
   "upload_type": "software",
-  "description": "This software tests Zenodo's GitHub integration for MultiXscale",
+  "description": "<p>This archive documents a coordinated release of the European Environment for Scientific Software Installations (EESSI). The release manifest identifies the exact component releases and their version-specific DOIs, and records the deployed software environment using a named CVMFS snapshot, its repository revision, and its root catalog hash.</p><p>Cite this record when referring to the coordinated EESSI release as a whole. The archive contains the release manifest and the tooling used to create it; it does not contain the deployed software. The component releases are archived separately, and the software is distributed through the <code>software.eessi.io</code> CVMFS repository.</p>",
   "creators": [
     {
-      "name": "Nada, John",
-      "affiliation": "USC"
-    },
-    {
-      "name": "Thompson, Holly",
-      "affiliation": "UC Berkeley"
-    },
-    {
-      "name": "Armitage, Frank",
-      "affiliation": "UCLA"
+      "name": "EESSI Community"
     }
   ],
   "keywords": [
-    "sunglasses",
-    "carpenter"
-  ],
-  "communities": [
-    {"identifier": "test-eessi-community"}
+    "EESSI",
+    "high-performance computing",
+    "scientific software",
+    "software distribution",
+    "CVMFS"
   ],
   "grants": [
-    {"id": "00k4n6c32::101093169"}
+    {
+      "id": "00k4n6c32::101093169"
+    }
   ],
   "access_right": "open",
   "license": "GPL-2.0-only",
-  "language": "eng"
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://www.eessi.io/",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.eessi.io/docs/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
 }
